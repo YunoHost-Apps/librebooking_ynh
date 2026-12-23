@@ -7,7 +7,7 @@ name = "LibreBooking"
 description.en = "Resource scheduling solution"
 description.fr = "Solution de réservation des ressources"
 
-version = "7.2.0~ynh1"
+version = "8.0.0~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -87,8 +87,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-        url = "https://github.com/LibreBooking/app/archive/refs/tags/v7.2.0.tar.gz"
-        sha256 = "7d261dcb182bbb5a736e25fe658e8c13e215ef36cde473b5c662b1b2b8ff3cab"
+        url = "https://github.com/LibreBooking/app/archive/refs/tags/v8.0.0.tar.gz"
+        sha256 = "eb80064ea5c335cbf1098a3588d62f2317e5cb0e3fdbd345f439211f0d0d8f51"
 
         autoupdate.strategy = "latest_github_tag"
 
